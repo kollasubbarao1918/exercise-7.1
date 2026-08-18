@@ -1,0 +1,32 @@
+public class MorningThread {
+    public static void main(String[] args) {
+        System.out.println("Program started. Waiting for 3 seconds...");
+
+        try {
+            // Pause the execution for 3000 milliseconds (3 seconds)
+            Thread.sleep(3000);
+        } catch (InterruptedException e) {
+            // Handle the exception if the sleep gets interrupted
+            System.out.println("The thread was interrupted!");
+        }
+
+        // This message displays after the wait time finishes
+        System.out.println("Good Morning!");
+    }
+}
+public class MorningThread {
+    public static void main(String[] args) {
+        System.out.println("Program started. Waiting for 3 seconds...");
+
+        try {
+            // Pause the execution for 3000 milliseconds (3 seconds)
+            Thread.sleep(3000);
+        } catch (InterruptedException e) {
+            // Handle the exception if the sleep gets interrupted
+            System.out.println("The thread was interrupted!");
+        }
+
+        // This message displays after the wait time finishes
+        System.out.println("Good Morning!");
+    }
+}
